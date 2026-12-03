@@ -1,6 +1,6 @@
 # Hi, I'm Prasanth Chilaka 👋
 
-### Aspiring Full Stack & AI Developer | Open to Internship Opportunities
+### Aspiring AI Developer | Open to Internship Opportunities
 
 B.Tech graduate in **Artificial Intelligence and Data Science** from **Usha Rama College of Engineering and Technology (2026)**. I am interested in building practical full-stack applications and AI-powered solutions.
 
